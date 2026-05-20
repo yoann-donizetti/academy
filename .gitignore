@@ -1,0 +1,15 @@
+# Ignorer tous les fichiers dans data/raw mais garder le dossier
+data/raw/*
+!data/raw/.gitkeep
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.gitkeep
